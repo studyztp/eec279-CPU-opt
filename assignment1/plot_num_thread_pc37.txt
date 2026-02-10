@@ -1,0 +1,768 @@
+Max error: 0
+thread: 1, blocks: 4096 
+Bandwidth (GB/s): 5.651198 
+Max error: 0
+thread: 2, blocks: 4096 
+Bandwidth (GB/s): 8.477041 
+Max error: 0
+thread: 3, blocks: 4096 
+Bandwidth (GB/s): 9.191155 
+Max error: 0
+thread: 4, blocks: 4096 
+Bandwidth (GB/s): 10.070583 
+Max error: 0
+thread: 5, blocks: 4096 
+Bandwidth (GB/s): 10.146462 
+Max error: 0
+thread: 6, blocks: 4096 
+Bandwidth (GB/s): 9.686316 
+Max error: 0
+thread: 7, blocks: 4096 
+Bandwidth (GB/s): 10.025394 
+Max error: 0
+thread: 8, blocks: 4096 
+Bandwidth (GB/s): 7.078468 
+Max error: 0
+thread: 9, blocks: 4096 
+Bandwidth (GB/s): 10.345884 
+Max error: 0
+thread: 10, blocks: 4096 
+Bandwidth (GB/s): 7.160839 
+Max error: 0
+thread: 11, blocks: 4096 
+Bandwidth (GB/s): 8.450988 
+Max error: 0
+thread: 12, blocks: 4096 
+Bandwidth (GB/s): 7.889566 
+Max error: 0
+thread: 13, blocks: 4096 
+Bandwidth (GB/s): 7.762016 
+Max error: 0
+thread: 14, blocks: 4096 
+Bandwidth (GB/s): 7.829401 
+Max error: 0
+thread: 15, blocks: 4096 
+Bandwidth (GB/s): 7.430526 
+Max error: 0
+thread: 16, blocks: 4096 
+Bandwidth (GB/s): 7.474310 
+Max error: 0
+thread: 17, blocks: 4096 
+Bandwidth (GB/s): 7.336119 
+Max error: 0
+thread: 18, blocks: 4096 
+Bandwidth (GB/s): 8.630539 
+Max error: 0
+thread: 19, blocks: 4096 
+Bandwidth (GB/s): 7.928222 
+Max error: 0
+thread: 20, blocks: 4096 
+Bandwidth (GB/s): 7.744741 
+Max error: 0
+thread: 21, blocks: 4096 
+Bandwidth (GB/s): 8.360606 
+Max error: 0
+thread: 22, blocks: 4096 
+Bandwidth (GB/s): 7.935741 
+Max error: 0
+thread: 23, blocks: 4096 
+Bandwidth (GB/s): 8.000326 
+Max error: 0
+thread: 24, blocks: 4096 
+Bandwidth (GB/s): 8.280150 
+Max error: 0
+thread: 25, blocks: 4096 
+Bandwidth (GB/s): 8.338090 
+Max error: 0
+thread: 26, blocks: 4096 
+Bandwidth (GB/s): 9.199972 
+Max error: 0
+thread: 27, blocks: 4096 
+Bandwidth (GB/s): 8.690240 
+Max error: 0
+thread: 28, blocks: 4096 
+Bandwidth (GB/s): 8.097696 
+Max error: 0
+thread: 29, blocks: 4096 
+Bandwidth (GB/s): 8.040240 
+Max error: 0
+thread: 30, blocks: 4096 
+Bandwidth (GB/s): 8.385030 
+Max error: 0
+thread: 31, blocks: 4096 
+Bandwidth (GB/s): 8.065142 
+Max error: 0
+thread: 32, blocks: 4096 
+Bandwidth (GB/s): 8.828577 
+Max error: 0
+thread: 33, blocks: 4096 
+Bandwidth (GB/s): 8.423470 
+Max error: 0
+thread: 34, blocks: 4096 
+Bandwidth (GB/s): 8.775772 
+Max error: 0
+thread: 35, blocks: 4096 
+Bandwidth (GB/s): 8.944656 
+Max error: 0
+thread: 36, blocks: 4096 
+Bandwidth (GB/s): 8.975690 
+Max error: 0
+thread: 37, blocks: 4096 
+Bandwidth (GB/s): 8.785772 
+Max error: 0
+thread: 38, blocks: 4096 
+Bandwidth (GB/s): 8.714701 
+Max error: 0
+thread: 39, blocks: 4096 
+Bandwidth (GB/s): 9.036125 
+Max error: 0
+thread: 40, blocks: 4096 
+Bandwidth (GB/s): 8.212188 
+Max error: 0
+thread: 41, blocks: 4096 
+Bandwidth (GB/s): 9.544541 
+Max error: 0
+thread: 42, blocks: 4096 
+Bandwidth (GB/s): 8.922128 
+Max error: 0
+thread: 43, blocks: 4096 
+Bandwidth (GB/s): 9.606567 
+Max error: 0
+thread: 44, blocks: 4096 
+Bandwidth (GB/s): 8.635657 
+Max error: 0
+thread: 45, blocks: 4096 
+Bandwidth (GB/s): 9.094644 
+Max error: 0
+thread: 46, blocks: 4096 
+Bandwidth (GB/s): 9.298305 
+Max error: 0
+thread: 47, blocks: 4096 
+Bandwidth (GB/s): 9.160109 
+Max error: 0
+thread: 48, blocks: 4096 
+Bandwidth (GB/s): 9.074914 
+Max error: 0
+thread: 49, blocks: 4096 
+Bandwidth (GB/s): 9.340713 
+Max error: 0
+thread: 50, blocks: 4096 
+Bandwidth (GB/s): 8.914239 
+Max error: 0
+thread: 51, blocks: 4096 
+Bandwidth (GB/s): 9.295007 
+Max error: 0
+thread: 52, blocks: 4096 
+Bandwidth (GB/s): 8.815712 
+Max error: 0
+thread: 53, blocks: 4096 
+Bandwidth (GB/s): 9.450036 
+Max error: 0
+thread: 54, blocks: 4096 
+Bandwidth (GB/s): 9.198465 
+Max error: 0
+thread: 55, blocks: 4096 
+Bandwidth (GB/s): 9.600000 
+Max error: 0
+thread: 56, blocks: 4096 
+Bandwidth (GB/s): 9.303145 
+Max error: 0
+thread: 57, blocks: 4096 
+Bandwidth (GB/s): 10.094886 
+Max error: 0
+thread: 58, blocks: 4096 
+Bandwidth (GB/s): 8.831155 
+Max error: 0
+thread: 59, blocks: 4096 
+Bandwidth (GB/s): 9.007766 
+Max error: 0
+thread: 60, blocks: 4096 
+Bandwidth (GB/s): 9.243659 
+Max error: 0
+thread: 61, blocks: 4096 
+Bandwidth (GB/s): 9.705203 
+Max error: 0
+thread: 62, blocks: 4096 
+Bandwidth (GB/s): 8.943232 
+Max error: 0
+thread: 63, blocks: 4096 
+Bandwidth (GB/s): 9.723442 
+Max error: 0
+thread: 64, blocks: 4096 
+Bandwidth (GB/s): 9.780033 
+Max error: 0
+thread: 65, blocks: 4096 
+Bandwidth (GB/s): 10.265664 
+Max error: 0
+thread: 66, blocks: 4096 
+Bandwidth (GB/s): 10.172185 
+Max error: 0
+thread: 67, blocks: 4096 
+Bandwidth (GB/s): 10.039216 
+Max error: 0
+thread: 68, blocks: 4096 
+Bandwidth (GB/s): 9.170577 
+Max error: 0
+thread: 69, blocks: 4096 
+Bandwidth (GB/s): 9.667978 
+Max error: 0
+thread: 70, blocks: 4096 
+Bandwidth (GB/s): 9.736926 
+Max error: 0
+thread: 71, blocks: 4096 
+Bandwidth (GB/s): 9.095064 
+Max error: 0
+thread: 72, blocks: 4096 
+Bandwidth (GB/s): 8.996019 
+Max error: 0
+thread: 73, blocks: 4096 
+Bandwidth (GB/s): 9.802952 
+Max error: 0
+thread: 74, blocks: 4096 
+Bandwidth (GB/s): 9.543846 
+Max error: 0
+thread: 75, blocks: 4096 
+Bandwidth (GB/s): 10.093849 
+Max error: 0
+thread: 76, blocks: 4096 
+Bandwidth (GB/s): 9.123129 
+Max error: 0
+thread: 77, blocks: 4096 
+Bandwidth (GB/s): 9.254537 
+Max error: 0
+thread: 78, blocks: 4096 
+Bandwidth (GB/s): 9.829172 
+Max error: 0
+thread: 79, blocks: 4096 
+Bandwidth (GB/s): 9.992021 
+Max error: 0
+thread: 80, blocks: 4096 
+Bandwidth (GB/s): 9.136060 
+Max error: 0
+thread: 81, blocks: 4096 
+Bandwidth (GB/s): 9.516590 
+Max error: 0
+thread: 82, blocks: 4096 
+Bandwidth (GB/s): 9.911926 
+Max error: 0
+thread: 83, blocks: 4096 
+Bandwidth (GB/s): 9.544310 
+Max error: 0
+thread: 84, blocks: 4096 
+Bandwidth (GB/s): 9.268498 
+Max error: 0
+thread: 85, blocks: 4096 
+Bandwidth (GB/s): 9.707598 
+Max error: 0
+thread: 86, blocks: 4096 
+Bandwidth (GB/s): 9.617846 
+Max error: 0
+thread: 87, blocks: 4096 
+Bandwidth (GB/s): 9.309532 
+Max error: 0
+thread: 88, blocks: 4096 
+Bandwidth (GB/s): 9.707120 
+Max error: 0
+thread: 89, blocks: 4096 
+Bandwidth (GB/s): 10.039984 
+Max error: 0
+thread: 90, blocks: 4096 
+Bandwidth (GB/s): 9.958365 
+Max error: 0
+thread: 91, blocks: 4096 
+Bandwidth (GB/s): 9.495907 
+Max error: 0
+thread: 92, blocks: 4096 
+Bandwidth (GB/s): 10.244002 
+Max error: 0
+thread: 93, blocks: 4096 
+Bandwidth (GB/s): 9.826715 
+Max error: 0
+thread: 94, blocks: 4096 
+Bandwidth (GB/s): 10.189318 
+Max error: 0
+thread: 95, blocks: 4096 
+Bandwidth (GB/s): 10.325779 
+Max error: 0
+thread: 96, blocks: 4096 
+Bandwidth (GB/s): 10.448980 
+Max error: 0
+thread: 97, blocks: 4096 
+Bandwidth (GB/s): 10.622292 
+Max error: 0
+thread: 98, blocks: 4096 
+Bandwidth (GB/s): 10.797891 
+Max error: 0
+thread: 99, blocks: 4096 
+Bandwidth (GB/s): 10.541419 
+Max error: 0
+thread: 100, blocks: 4096 
+Bandwidth (GB/s): 10.025905 
+Max error: 0
+thread: 101, blocks: 4096 
+Bandwidth (GB/s): 10.237601 
+Max error: 0
+thread: 102, blocks: 4096 
+Bandwidth (GB/s): 9.833596 
+Max error: 0
+thread: 103, blocks: 4096 
+Bandwidth (GB/s): 9.607741 
+Max error: 0
+thread: 104, blocks: 4096 
+Bandwidth (GB/s): 9.737649 
+Max error: 0
+thread: 105, blocks: 4096 
+Bandwidth (GB/s): 10.378378 
+Max error: 0
+thread: 106, blocks: 4096 
+Bandwidth (GB/s): 9.523505 
+Max error: 0
+thread: 107, blocks: 4096 
+Bandwidth (GB/s): 10.595958 
+Max error: 0
+thread: 108, blocks: 4096 
+Bandwidth (GB/s): 10.137830 
+Max error: 0
+thread: 109, blocks: 4096 
+Bandwidth (GB/s): 9.503710 
+Max error: 0
+thread: 110, blocks: 4096 
+Bandwidth (GB/s): 9.864184 
+Max error: 0
+thread: 111, blocks: 4096 
+Bandwidth (GB/s): 9.371434 
+Max error: 0
+thread: 112, blocks: 4096 
+Bandwidth (GB/s): 9.884518 
+Max error: 0
+thread: 113, blocks: 4096 
+Bandwidth (GB/s): 10.479053 
+Max error: 0
+thread: 114, blocks: 4096 
+Bandwidth (GB/s): 10.789595 
+Max error: 0
+thread: 115, blocks: 4096 
+Bandwidth (GB/s): 10.191960 
+Max error: 0
+thread: 116, blocks: 4096 
+Bandwidth (GB/s): 9.556371 
+Max error: 0
+thread: 117, blocks: 4096 
+Bandwidth (GB/s): 9.052351 
+Max error: 0
+thread: 118, blocks: 4096 
+Bandwidth (GB/s): 9.929697 
+Max error: 0
+thread: 119, blocks: 4096 
+Bandwidth (GB/s): 9.625615 
+Max error: 0
+thread: 120, blocks: 4096 
+Bandwidth (GB/s): 9.788066 
+Max error: 0
+thread: 121, blocks: 4096 
+Bandwidth (GB/s): 10.557835 
+Max error: 0
+thread: 122, blocks: 4096 
+Bandwidth (GB/s): 10.226418 
+Max error: 0
+thread: 123, blocks: 4096 
+Bandwidth (GB/s): 10.009062 
+Max error: 0
+thread: 124, blocks: 4096 
+Bandwidth (GB/s): 10.357875 
+Max error: 0
+thread: 125, blocks: 4096 
+Bandwidth (GB/s): 9.564507 
+Max error: 0
+thread: 126, blocks: 4096 
+Bandwidth (GB/s): 9.376127 
+Max error: 0
+thread: 127, blocks: 4096 
+Bandwidth (GB/s): 10.155372 
+Max error: 0
+thread: 128, blocks: 4096 
+Bandwidth (GB/s): 9.670831 
+Max error: 0
+thread: 129, blocks: 4096 
+Bandwidth (GB/s): 11.380742 
+Max error: 0
+thread: 130, blocks: 4096 
+Bandwidth (GB/s): 11.506628 
+Max error: 0
+thread: 131, blocks: 4096 
+Bandwidth (GB/s): 10.894522 
+Max error: 0
+thread: 132, blocks: 4096 
+Bandwidth (GB/s): 10.548205 
+Max error: 0
+thread: 133, blocks: 4096 
+Bandwidth (GB/s): 10.581416 
+Max error: 0
+thread: 134, blocks: 4096 
+Bandwidth (GB/s): 10.039984 
+Max error: 0
+thread: 135, blocks: 4096 
+Bandwidth (GB/s): 10.056161 
+Max error: 0
+thread: 136, blocks: 4096 
+Bandwidth (GB/s): 10.254955 
+Max error: 0
+thread: 137, blocks: 4096 
+Bandwidth (GB/s): 10.685217 
+Max error: 0
+thread: 138, blocks: 4096 
+Bandwidth (GB/s): 10.702376 
+Max error: 0
+thread: 139, blocks: 4096 
+Bandwidth (GB/s): 10.722513 
+Max error: 0
+thread: 140, blocks: 4096 
+Bandwidth (GB/s): 10.148295 
+Max error: 0
+thread: 141, blocks: 4096 
+Bandwidth (GB/s): 10.218445 
+Max error: 0
+thread: 142, blocks: 4096 
+Bandwidth (GB/s): 10.551319 
+Max error: 0
+thread: 143, blocks: 4096 
+Bandwidth (GB/s): 10.137830 
+Max error: 0
+thread: 144, blocks: 4096 
+Bandwidth (GB/s): 10.360877 
+Max error: 0
+thread: 145, blocks: 4096 
+Bandwidth (GB/s): 10.934513 
+Max error: 0
+thread: 146, blocks: 4096 
+Bandwidth (GB/s): 10.648180 
+Max error: 0
+thread: 147, blocks: 4096 
+Bandwidth (GB/s): 10.320088 
+Max error: 0
+thread: 148, blocks: 4096 
+Bandwidth (GB/s): 9.825487 
+Max error: 0
+thread: 149, blocks: 4096 
+Bandwidth (GB/s): 10.155896 
+Max error: 0
+thread: 150, blocks: 4096 
+Bandwidth (GB/s): 10.300624 
+Max error: 0
+thread: 151, blocks: 4096 
+Bandwidth (GB/s): 10.138614 
+Max error: 0
+thread: 152, blocks: 4096 
+Bandwidth (GB/s): 10.032300 
+Max error: 0
+thread: 153, blocks: 4096 
+Bandwidth (GB/s): 9.976557 
+Max error: 0
+thread: 154, blocks: 4096 
+Bandwidth (GB/s): 10.616843 
+Max error: 0
+thread: 155, blocks: 4096 
+Bandwidth (GB/s): 10.468452 
+Max error: 0
+thread: 156, blocks: 4096 
+Bandwidth (GB/s): 10.109420 
+Max error: 0
+thread: 157, blocks: 4096 
+Bandwidth (GB/s): 10.312510 
+Max error: 0
+thread: 158, blocks: 4096 
+Bandwidth (GB/s): 10.108381 
+Max error: 0
+thread: 159, blocks: 4096 
+Bandwidth (GB/s): 10.478495 
+Max error: 0
+thread: 160, blocks: 4096 
+Bandwidth (GB/s): 10.171659 
+Max error: 0
+thread: 161, blocks: 4096 
+Bandwidth (GB/s): 11.365610 
+Max error: 0
+thread: 162, blocks: 4096 
+Bandwidth (GB/s): 11.196993 
+Max error: 0
+thread: 163, blocks: 4096 
+Bandwidth (GB/s): 11.123193 
+Max error: 0
+thread: 164, blocks: 4096 
+Bandwidth (GB/s): 10.520548 
+Max error: 0
+thread: 165, blocks: 4096 
+Bandwidth (GB/s): 11.091817 
+Max error: 0
+thread: 166, blocks: 4096 
+Bandwidth (GB/s): 11.050670 
+Max error: 0
+thread: 167, blocks: 4096 
+Bandwidth (GB/s): 10.399513 
+Max error: 0
+thread: 168, blocks: 4096 
+Bandwidth (GB/s): 10.020795 
+Max error: 0
+thread: 169, blocks: 4096 
+Bandwidth (GB/s): 10.119827 
+Max error: 0
+thread: 170, blocks: 4096 
+Bandwidth (GB/s): 10.835381 
+Max error: 0
+thread: 171, blocks: 4096 
+Bandwidth (GB/s): 9.663226 
+Max error: 0
+thread: 172, blocks: 4096 
+Bandwidth (GB/s): 9.932456 
+Max error: 0
+thread: 173, blocks: 4096 
+Bandwidth (GB/s): 9.663464 
+Max error: 0
+thread: 174, blocks: 4096 
+Bandwidth (GB/s): 9.896708 
+Max error: 0
+thread: 175, blocks: 4096 
+Bandwidth (GB/s): 9.469836 
+Max error: 0
+thread: 176, blocks: 4096 
+Bandwidth (GB/s): 9.618551 
+Max error: 0
+thread: 177, blocks: 4096 
+Bandwidth (GB/s): 10.082979 
+Max error: 0
+thread: 178, blocks: 4096 
+Bandwidth (GB/s): 9.960131 
+Max error: 0
+thread: 179, blocks: 4096 
+Bandwidth (GB/s): 10.039216 
+Max error: 0
+thread: 180, blocks: 4096 
+Bandwidth (GB/s): 9.766187 
+Max error: 0
+thread: 181, blocks: 4096 
+Bandwidth (GB/s): 9.741750 
+Max error: 0
+thread: 182, blocks: 4096 
+Bandwidth (GB/s): 9.643556 
+Max error: 0
+thread: 183, blocks: 4096 
+Bandwidth (GB/s): 10.172185 
+Max error: 0
+thread: 184, blocks: 4096 
+Bandwidth (GB/s): 9.827943 
+Max error: 0
+thread: 185, blocks: 4096 
+Bandwidth (GB/s): 10.490235 
+Max error: 0
+thread: 186, blocks: 4096 
+Bandwidth (GB/s): 10.475982 
+Max error: 0
+thread: 187, blocks: 4096 
+Bandwidth (GB/s): 10.774812 
+Max error: 0
+thread: 188, blocks: 4096 
+Bandwidth (GB/s): 10.376735 
+Max error: 0
+thread: 189, blocks: 4096 
+Bandwidth (GB/s): 9.942753 
+Max error: 0
+thread: 190, blocks: 4096 
+Bandwidth (GB/s): 9.389112 
+Max error: 0
+thread: 191, blocks: 4096 
+Bandwidth (GB/s): 10.006514 
+Max error: 0
+thread: 192, blocks: 4096 
+Bandwidth (GB/s): 9.615024 
+Max error: 0
+thread: 193, blocks: 4096 
+Bandwidth (GB/s): 10.375092 
+Max error: 0
+thread: 194, blocks: 4096 
+Bandwidth (GB/s): 10.718713 
+Max error: 0
+thread: 195, blocks: 4096 
+Bandwidth (GB/s): 10.841356 
+Max error: 0
+thread: 196, blocks: 4096 
+Bandwidth (GB/s): 10.251479 
+Max error: 0
+thread: 197, blocks: 4096 
+Bandwidth (GB/s): 10.126343 
+Max error: 0
+thread: 198, blocks: 4096 
+Bandwidth (GB/s): 9.872605 
+Max error: 0
+thread: 199, blocks: 4096 
+Bandwidth (GB/s): 10.443707 
+Max error: 0
+thread: 200, blocks: 4096 
+Bandwidth (GB/s): 9.968969 
+Max error: 0
+thread: 201, blocks: 4096 
+Bandwidth (GB/s): 10.215260 
+Max error: 0
+thread: 202, blocks: 4096 
+Bandwidth (GB/s): 10.194866 
+Max error: 0
+thread: 203, blocks: 4096 
+Bandwidth (GB/s): 9.818127 
+Max error: 0
+thread: 204, blocks: 4096 
+Bandwidth (GB/s): 10.801747 
+Max error: 0
+thread: 205, blocks: 4096 
+Bandwidth (GB/s): 9.722961 
+Max error: 0
+thread: 206, blocks: 4096 
+Bandwidth (GB/s): 10.634070 
+Max error: 0
+thread: 207, blocks: 4096 
+Bandwidth (GB/s): 9.830892 
+Max error: 0
+thread: 208, blocks: 4096 
+Bandwidth (GB/s): 9.636466 
+Max error: 0
+thread: 209, blocks: 4096 
+Bandwidth (GB/s): 9.893720 
+Max error: 0
+thread: 210, blocks: 4096 
+Bandwidth (GB/s): 10.362242 
+Max error: 0
+thread: 211, blocks: 4096 
+Bandwidth (GB/s): 9.957861 
+Max error: 0
+thread: 212, blocks: 4096 
+Bandwidth (GB/s): 9.564739 
+Max error: 0
+thread: 213, blocks: 4096 
+Bandwidth (GB/s): 9.830646 
+Max error: 0
+thread: 214, blocks: 4096 
+Bandwidth (GB/s): 9.915175 
+Max error: 0
+thread: 215, blocks: 4096 
+Bandwidth (GB/s): 10.828221 
+Max error: 0
+thread: 216, blocks: 4096 
+Bandwidth (GB/s): 9.640010 
+Max error: 0
+thread: 217, blocks: 4096 
+Bandwidth (GB/s): 9.704485 
+Max error: 0
+thread: 218, blocks: 4096 
+Bandwidth (GB/s): 10.194073 
+Max error: 0
+thread: 219, blocks: 4096 
+Bandwidth (GB/s): 10.087893 
+Max error: 0
+thread: 220, blocks: 4096 
+Bandwidth (GB/s): 9.385750 
+Max error: 0
+thread: 221, blocks: 4096 
+Bandwidth (GB/s): 9.657767 
+Max error: 0
+thread: 222, blocks: 4096 
+Bandwidth (GB/s): 9.963159 
+Max error: 0
+thread: 223, blocks: 4096 
+Bandwidth (GB/s): 9.461860 
+Max error: 0
+thread: 224, blocks: 4096 
+Bandwidth (GB/s): 10.154323 
+Max error: 0
+thread: 225, blocks: 4096 
+Bandwidth (GB/s): 9.760854 
+Max error: 0
+thread: 226, blocks: 4096 
+Bandwidth (GB/s): 9.436429 
+Max error: 0
+thread: 227, blocks: 4096 
+Bandwidth (GB/s): 10.500040 
+Max error: 0
+thread: 228, blocks: 4096 
+Bandwidth (GB/s): 9.602344 
+Max error: 0
+thread: 229, blocks: 4096 
+Bandwidth (GB/s): 9.861958 
+Max error: 0
+thread: 230, blocks: 4096 
+Bandwidth (GB/s): 9.778330 
+Max error: 0
+thread: 231, blocks: 4096 
+Bandwidth (GB/s): 9.499577 
+Max error: 0
+thread: 232, blocks: 4096 
+Bandwidth (GB/s): 9.452308 
+Max error: 0
+thread: 233, blocks: 4096 
+Bandwidth (GB/s): 9.682023 
+Max error: 0
+thread: 234, blocks: 4096 
+Bandwidth (GB/s): 9.724885 
+Max error: 0
+thread: 235, blocks: 4096 
+Bandwidth (GB/s): 9.826470 
+Max error: 0
+thread: 236, blocks: 4096 
+Bandwidth (GB/s): 8.957084 
+Max error: 0
+thread: 237, blocks: 4096 
+Bandwidth (GB/s): 9.311516 
+Max error: 0
+thread: 238, blocks: 4096 
+Bandwidth (GB/s): 9.475769 
+Max error: 0
+thread: 239, blocks: 4096 
+Bandwidth (GB/s): 9.753348 
+Max error: 0
+thread: 240, blocks: 4096 
+Bandwidth (GB/s): 9.571492 
+Max error: 0
+thread: 241, blocks: 4096 
+Bandwidth (GB/s): 9.587360 
+Max error: 0
+thread: 242, blocks: 4096 
+Bandwidth (GB/s): 8.302001 
+Max error: 0
+thread: 243, blocks: 4096 
+Bandwidth (GB/s): 9.363178 
+Max error: 0
+thread: 244, blocks: 4096 
+Bandwidth (GB/s): 9.361840 
+Max error: 0
+thread: 245, blocks: 4096 
+Bandwidth (GB/s): 8.961167 
+Max error: 0
+thread: 246, blocks: 4096 
+Bandwidth (GB/s): 9.651367 
+Max error: 0
+thread: 247, blocks: 4096 
+Bandwidth (GB/s): 9.189437 
+Max error: 0
+thread: 248, blocks: 4096 
+Bandwidth (GB/s): 9.627265 
+Max error: 0
+thread: 249, blocks: 4096 
+Bandwidth (GB/s): 9.699935 
+Max error: 0
+thread: 250, blocks: 4096 
+Bandwidth (GB/s): 9.475769 
+Max error: 0
+thread: 251, blocks: 4096 
+Bandwidth (GB/s): 9.595315 
+Max error: 0
+thread: 252, blocks: 4096 
+Bandwidth (GB/s): 9.425798 
+Max error: 0
+thread: 253, blocks: 4096 
+Bandwidth (GB/s): 9.952820 
+Max error: 0
+thread: 254, blocks: 4096 
+Bandwidth (GB/s): 10.088670 
+Max error: 0
+thread: 255, blocks: 4096 
+Bandwidth (GB/s): 10.055903 
+Max error: 0
+thread: 256, blocks: 4096 
+Bandwidth (GB/s): 9.812002 

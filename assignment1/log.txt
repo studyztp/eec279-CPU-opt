@@ -1,0 +1,9 @@
+studyztp@ad3.ucdavis.edu@crystal:~/uc/eec279/assignment1$ ps 
+    PID TTY          TIME CMD
+  10300 pts/1    00:00:00 bash
+  10726 pts/1    00:00:00 ps
+studyztp@ad3.ucdavis.edu@crystal:~/uc/eec279/assignment1$ who
+toneill  :1           2022-10-03 13:50 (:1)
+studyztp@ad3.ucdavis.edu pts/1        2022-10-03 17:25 (169.237.233.18)
+studyztp@ad3.ucdavis.edu@crystal:~/uc/eec279/assignment1$ 
+

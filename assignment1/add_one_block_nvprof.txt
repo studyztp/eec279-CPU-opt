@@ -1,0 +1,28 @@
+Max error: 0
+
+
+==948018== NVPROF is profiling process 948018, command: ./add_one_block
+==948018== Profiling application: ./add_one_block
+==948018== Profiling result:
+            Type  Time(%)      Time     Calls       Avg       Min       Max  Name
+ GPU activities:  100.00%  2.4669ms         1  2.4669ms  2.4669ms  2.4669ms  add(int, float*, float*)
+      API calls:   98.03%  150.06ms         2  75.028ms  89.606us  149.97ms  cudaMallocManaged
+                    1.61%  2.4684ms         1  2.4684ms  2.4684ms  2.4684ms  cudaDeviceSynchronize
+                    0.28%  435.69us         2  217.84us  210.00us  225.69us  cudaFree
+                    0.05%  71.552us       101     708ns      85ns  29.578us  cuDeviceGetAttribute
+                    0.01%  21.393us         1  21.393us  21.393us  21.393us  cudaLaunchKernel
+                    0.01%  12.459us         1  12.459us  12.459us  12.459us  cuDeviceGetName
+                    0.01%  8.4530us         1  8.4530us  8.4530us  8.4530us  cuDeviceGetPCIBusId
+                    0.00%     901ns         3     300ns     182ns     479ns  cuDeviceGetCount
+                    0.00%     493ns         2     246ns     110ns     383ns  cuDeviceGet
+                    0.00%     430ns         1     430ns     430ns     430ns  cuModuleGetLoadingMode
+                    0.00%     233ns         1     233ns     233ns     233ns  cuDeviceTotalMem
+                    0.00%     159ns         1     159ns     159ns     159ns  cuDeviceGetUuid
+
+==948018== Unified Memory profiling result:
+Device "NVIDIA GeForce RTX 2060 (0)"
+   Count  Avg Size  Min Size  Max Size  Total Size  Total Time  Name
+      48  170.67KB  4.0000KB  0.9961MB  8.000000MB  691.8750us  Host To Device
+      24  170.67KB  4.0000KB  0.9961MB  4.000000MB  339.3770us  Device To Host
+      12         -         -         -           -  1.672755ms  Gpu page fault groups
+Total CPU Page faults: 36

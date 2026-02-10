@@ -1,0 +1,4 @@
+Max error: 0
+thread: 256, blocks: 1088 
+the time 3.705312 
+Bandwidth (GB/s): 3.395911 
